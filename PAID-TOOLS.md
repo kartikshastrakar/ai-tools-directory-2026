@@ -64,6 +64,7 @@ A directory of commercial AI products, paid plans, hosted services, and usage-ba
 | 41 | [InVideo AI](https://invideo.io/) | Create videos from prompts and scripts. | Subscription/credits; free plan may be limited |
 | 42 | [Descript](https://www.descript.com/) | Edit audio and video using text-based workflows. | Subscription; free tier may be limited |
 | 43 | [VEED](https://www.veed.io/) | Online video editor with AI subtitles and tools. | Subscription; free tier may be limited |
+| 167 | [LobbyClip](https://www.lobbyclip.com/) | Generate Hotel Lobby-style duo MP4 clips from two photos of friends, couples or pets. | One-time video purchases or prepaid credits; separate free PNG preview and limited one-lifetime video trial |
 
 ## Audio, voice, transcription, and music
 
