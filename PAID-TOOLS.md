@@ -64,6 +64,7 @@ A directory of commercial AI products, paid plans, hosted services, and usage-ba
 | 41 | [InVideo AI](https://invideo.io/) | Create videos from prompts and scripts. | Subscription/credits; free plan may be limited |
 | 42 | [Descript](https://www.descript.com/) | Edit audio and video using text-based workflows. | Subscription; free tier may be limited |
 | 43 | [VEED](https://www.veed.io/) | Online video editor with AI subtitles and tools. | Subscription; free tier may be limited |
+| 167 | [GenPlenty](https://genplenty.com/) | Animate a still image using a motion prompt and preview the credit estimate. | Hosted subscription with shared image and video credits |
 
 ## Audio, voice, transcription, and music
 
@@ -250,4 +251,4 @@ A directory of commercial AI products, paid plans, hosted services, and usage-ba
 - **Paid / commercial** identifies products where paid plans, API billing, credits, or enterprise contracts are a normal access route. Some may still offer free trials or limited free plans.
 - Free-tier eligibility, regional access, commercial-use rights, and pricing can change. Verify the official website and terms before use.
 
-**Directory count: 166 entries.** Counts may include products with both free and paid options; this file groups them by the access model most useful for discovery.
+**Directory count: 167 entries.** Counts may include products with both free and paid options; this file groups them by the access model most useful for discovery.
