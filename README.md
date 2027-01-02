@@ -5,7 +5,7 @@ A categorized, community-maintained directory of AI tools for developers, design
 ## Browse the directory
 
 - [Free, Freemium & Open-Source AI Tools](FREE-TOOLS.md) — 131 entries.
-- [Paid & Commercial AI Tools](PAID-TOOLS.md) — 166 entries.
+- [Paid & Commercial AI Tools](PAID-TOOLS.md) — 167 entries.
 - [Contributing Guidelines](CONTRIBUTING.md).
 
 ## Categories covered
